@@ -717,3 +717,4 @@ app.listen(PORT, () => {
   console.log(`Serveur demarre sur le port ${PORT}`);
   startScheduler();
 });
+require('./pwa')(app);
